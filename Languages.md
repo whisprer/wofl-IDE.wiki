@@ -1,0 +1,21 @@
+<html>
+<body>
+<!--StartFragment--><h2>Supported Languages and Syntax Highlighting</h2><p></p><p>Syntax highlighting is a core feature of WOFL IDE, designed to be fast and efficient. It is implemented through a modular system where each language has its own dedicated parser. This keeps the core of the IDE minimal while allowing it to be easily extended to new languages.</p><p></p><h3>Currently Supported Languages</h3><p></p><p>WOFL IDE comes with built-in support for a wide range of common programming languages. The system is designed to provide essential highlighting without the overhead of complex, full-featured parsers.</p><div class="horizontal-scroll-wrapper"><div class="table-block-component"><response-element class="" ng-version="0.0.0-PLACEHOLDER"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!---->
+Language | Extensions | Key Features Highlighted
+-- | -- | --
+C/C++ | .c, .cpp, .h | Keywords, strings, comments, preprocessor directives.
+Python | .py | Keywords, strings (including triple quotes and f-strings).
+JavaScript | .js | ES6+ syntax, template literals, regex.
+Go | .go | Keywords, strings, comments.
+Rust | .rs | Keywords, strings, lifetimes.
+HTML | .html | Tags, attributes, entities.
+CSS | .css | Selectors, properties, values.
+JSON | .json | Structure validation and syntax highlighting.
+Markdown | .md | Headers, emphasis, code blocks.
+Shell | .sh, .bash | Variables, keywords, strings.
+Assembly | .asm | Instructions, registers, labels.
+Lua | .lua | Keywords, strings, comments.
+
+</div><div _ngcontent-ng-c86120509="" hide-from-message-actions="" class="table-footer hide-from-message-actions ng-star-inserted"><button _ngcontent-ng-c86120509="" mat-button="" class="mdc-button mat-mdc-button-base mat-mdc-button mat-unthemed" mat-ripple-loader-uninitialized="" mat-ripple-loader-class-name="mat-mdc-button-ripple" jslog="184701;track:generic_click,impression;BardVeMetadataKey:[[&quot;r_f9a49257e4eec3bc&quot;,&quot;c_9b4b14952005b2a8&quot;,null,null,null,null,null,null,1,null,null,null,0]]"><span class="mat-mdc-button-persistent-ripple mdc-button__ripple"></span><span class="mdc-button__label"><span _ngcontent-ng-c86120509="" class="export-sheets-button"><span _ngcontent-ng-c86120509="" class="export-sheets-icon"><mat-icon _ngcontent-ng-c86120509="" role="img" fonticon="drive_spreadsheet" class="mat-icon notranslate google-symbols mat-ligature-font mat-icon-no-color" aria-hidden="true" data-mat-icon-type="font" data-mat-icon-name="drive_spreadsheet"></mat-icon></span><span _ngcontent-ng-c86120509="">Export to Sheets</span></span></span><span class="mat-focus-indicator"></span><span class="mat-mdc-button-touch-target"></span></button></div><!----></div></table-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element></div></div><p></p><h3>How It Works</h3><p></p><p>The syntax highlighting system relies on a central <code>syntax_core.c</code> file that handles file extension detection to select the appropriate language-specific parser. Each language has its own dedicated <code>.c</code> file (e.g., <code>syntax_c.c</code>, <code>syntax_py.c</code>) that contains the logic for highlighting that specific language. This modular design makes it easy to add support for new languages by creating a new <code>syntax_*.c</code> file and linking it in.</p><p></p><h3>What's Left to Do</h3><p></p><p>While many languages are supported, the documentation indicates that there are still a few languages on the development roadmap. Specifically, the following are planned as new syntax highlighting plugins:</p><ul><li><p><b>C++:</b> The project structure notes a new file <code>syntax_cpp.c</code> that needs to be added.</p></li><li><p><b>Assembly:</b> Similarly, a <code>syntax_asm.c</code> file is listed as a new file to be implemented for this.</p></li></ul><p>This shows that the initial goal is to add a few more key languages to the core feature set.</p><hr><p></p><!--EndFragment-->
+</body>
+</html>
